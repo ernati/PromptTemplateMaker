@@ -1,0 +1,3 @@
+# Prompt Template Maker Requirements
+# tkinter is included in standard Python installation, no additional packages needed
+# This file is kept for future dependencies
